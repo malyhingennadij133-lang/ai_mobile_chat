@@ -19,7 +19,9 @@ class _AiChatScreenState extends State<AiChatScreen> {
   final List<Map<String, String>> _messages = [];
   bool _isLoading = false;
 
- final String _serverUrl = 'https://irwfyswtawiamejjmsjg.supabase.co';
+ 
+   final String _serverUrl = 'https://' 'ai-app-ms0a.' 'onrender.com';
+
 
 
   Future<void> _sendMessage() async {
